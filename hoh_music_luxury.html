@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HOH Music - Luxury Edition</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #000;
+            color: #d4af37;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background: #111;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 6px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #d4af37;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #aaa;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #d4af37;
+            border: none;
+            color: black;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .music-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 260px;
+            margin: 20px;
+            padding: 20px;
+            background: #111;
+            border: 1px solid #d4af37;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            border-top: 1px solid #d4af37;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">HOH</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Trending</a>
+        <a href="#">Premium</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>HOH Music</h1>
+    <p>Experience Sound in Luxury</p>
+    <button class="btn">Start Listening</button>
+</section>
+
+<section class="music-section">
+    <h2>🔥 Exclusive Collection</h2>
+
+    <div class="card">
+        <h3>Afro Luxury Mix</h3>
+        <p>Premium Afro vibes</p>
+        <audio controls></audio>
+    </div>
+
+    <div class="card">
+        <h3>Gold Hip Hop</h3>
+        <p>Elite rap selection</p>
+        <audio controls></audio>
+    </div>
+
+    <div class="card">
+        <h3>Midnight Lounge</h3>
+        <p>Smooth night rhythms</p>
+        <audio controls></audio>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 HOH Music - Luxury Edition. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
